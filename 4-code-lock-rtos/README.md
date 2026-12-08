@@ -13,7 +13,7 @@
 
 ## Сборка и запуск
 
-1. Открыть `Lab4_CodeLockRTOS` как Existing Projects into Workspace в STM32CubeIDE и собрать конфигурацию Debug. Альтернативно: `make -j4` в каталоге проекта.
+1. Открыть `4-code-lock-rtos` как Existing Projects into Workspace в STM32CubeIDE и собрать конфигурацию Debug. Альтернативно: `make -j4` в каталоге проекта.
 2. Подключить DBG USB и выполнить `make flash` (OpenOCD). Это прошьёт плату и сделает reset.
 3. Узнать текущий порт командой `ls /dev/cu.usbserial*` и запустить `./client/run.sh /dev/cu.usbserial-11101`, подставив свой порт. Закрыть другие программы, которые держат его. UART: USART6, 9600 бит/с, 8N1. Клиент откроет браузер и выполнит `PING` → `PONG L4 V5`.
 

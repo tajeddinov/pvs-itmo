@@ -41,5 +41,5 @@ code_lock.c/.h  прикладная программа: автомат INPUT / 
 
 ## Сборка и запуск
 
-- STM32CubeIDE: проект `Lab2_UartLock` → Run → Run Configurations → `Lab2_UartLock Debug` → Run.
+- STM32CubeIDE: проект `2-uart-lock` → Run → Run Configurations → `2-uart-lock Debug` → Run.
 - Терминал: `make` (сборка), `make test` (проверка логики на компьютере), `make flash` (прошивка).

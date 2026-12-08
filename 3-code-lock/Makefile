@@ -1,15 +1,15 @@
-# Сборка ЛР2 для стенда SDK-1.1MC.427 (STM32F427VIT6) без STM32CubeIDE.
+# Сборка ЛР3 для стенда SDK-1.1MC.427 (STM32F427VIT6) без STM32CubeIDE.
 #
-#   make          - собрать build-make/lab2.elf, .hex, .bin
+#   make          - собрать build-make/lab3.elf, .hex, .bin
 #   make flash    - собрать и прошить через встроенный отладчик стенда (OpenOCD)
 #   make debug    - запустить OpenOCD как GDB-сервер (порт 3333)
 #   make gdb      - подключиться отладчиком GDB к запущенному OpenOCD
 #   make clean    - удалить каталог build
 
-TARGET    = lab2
+TARGET    = lab3
 BUILD_DIR = build-make
 
-TOOLCHAIN ?= $(HOME)/opt/arm-gnu-toolchain-14.3.rel1-darwin-arm64-arm-none-eabi/bin
+TOOLCHAIN ?= $(or $(firstword $(wildcard /Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.*/tools/bin)),$(HOME)/opt/arm-gnu-toolchain-14.3.rel1-darwin-arm64-arm-none-eabi/bin)
 PREFIX    = $(TOOLCHAIN)/arm-none-eabi-
 CC        = $(PREFIX)gcc
 AS        = $(PREFIX)gcc -x assembler-with-cpp
@@ -30,6 +30,9 @@ C_SOURCES = \
 	Core/Src/led.c \
 	Core/Src/button.c \
 	Core/Src/code_lock.c \
+	Core/Src/i2c.c \
+	Core/Src/oled.c \
+	Core/Src/eeprom.c \
 	Core/Src/stm32f4xx_it.c \
 	Core/Src/system_stm32f4xx.c \
 	$(HAL_DIR)/stm32f4xx_hal.c \
@@ -42,6 +45,8 @@ C_SOURCES = \
 	$(HAL_DIR)/stm32f4xx_hal_flash.c \
 	$(HAL_DIR)/stm32f4xx_hal_flash_ex.c \
 	$(HAL_DIR)/stm32f4xx_hal_uart.c \
+	$(HAL_DIR)/stm32f4xx_hal_i2c.c \
+	$(HAL_DIR)/stm32f4xx_hal_i2c_ex.c \
 	$(HAL_DIR)/stm32f4xx_hal_dma.c \
 	$(HAL_DIR)/stm32f4xx_hal_dma_ex.c
 

@@ -38,19 +38,19 @@ code_lock.c/.h  прикладная логика: конечный автома
 
 ## Работа в STM32CubeIDE
 
-Каталог `~/Projects/itmo-sdk-lab1` — рабочее пространство (workspace), `Lab1_CodeLock` — проект.
+Каталог репозитория — рабочее пространство (workspace), `1-code-lock` — проект.
 
 1. **Импорт (один раз):** File → Import… → General → Existing Projects into Workspace → Next →
-   Select root directory: `~/Projects/itmo-sdk-lab1/Lab1_CodeLock` → флажок «Copy projects into
+   Select root directory: `<путь к репозиторию>/1-code-lock` → флажок «Copy projects into
    workspace» **не ставить** → Finish.
 2. **Сборка:** выделить проект в Project Explorer → Project → Build Project (значок молотка).
-   Результат: `Debug/Lab1_CodeLock.elf`, 0 errors, 0 warnings.
+   Результат: `Debug/1-code-lock.elf`, 0 errors, 0 warnings.
 3. **Настройка отладчика (один раз, по учебному пособию, раздел 4.4, шаг 13):**
    Run → Debug Configurations… → двойной щелчок по «STM32 C/C++ Application» →
    вкладка Debugger:
    - Debug probe: **ST-LINK (OpenOCD)**;
    - Configuration Script: **User Defined**, Script File → Browse… →
-     `Lab1_CodeLock/SDK1_1_M FTDBG.cfg` (предупреждение IDE о разборе файла игнорировать);
+     `1-code-lock/SDK1_1_M FTDBG.cfg` (предупреждение IDE о разборе файла игнорировать);
    - Apply.
 4. **Запуск:** Run → Run (прошить и запустить) или Run → Debug (пошаговая отладка).
 

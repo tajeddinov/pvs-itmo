@@ -9,7 +9,7 @@
 TARGET    = lab1
 BUILD_DIR = build-make
 
-TOOLCHAIN ?= $(HOME)/opt/arm-gnu-toolchain-14.3.rel1-darwin-arm64-arm-none-eabi/bin
+TOOLCHAIN ?= $(or $(firstword $(wildcard /Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.*/tools/bin)),$(HOME)/opt/arm-gnu-toolchain-14.3.rel1-darwin-arm64-arm-none-eabi/bin)
 PREFIX    = $(TOOLCHAIN)/arm-none-eabi-
 CC        = $(PREFIX)gcc
 AS        = $(PREFIX)gcc -x assembler-with-cpp
