@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.metadata/
+**/.settings/
+**/Debug/
+**/Release/
+**/build-make/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.log
+**/.gost-report/
+**/*.gost-meta.json
+reports/qa*/
+reports/qa*-contact.png
+Lab3_RhythmGame/

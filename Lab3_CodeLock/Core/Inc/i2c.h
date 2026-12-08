@@ -1,0 +1,14 @@
+/**
+ * @file    i2c.h
+ * @brief   Настройка I2C1 (аналог файла, создаваемого STM32CubeMX).
+ */
+#ifndef I2C_H
+#define I2C_H
+
+#include "main.h"
+
+extern I2C_HandleTypeDef hi2c1;
+
+void MX_I2C1_Init(void);
+
+#endif /* I2C_H */
