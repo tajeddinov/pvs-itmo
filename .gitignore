@@ -13,4 +13,5 @@
 **/*.gost-meta.json
 reports/qa*/
 reports/qa*-contact.png
+.report-qa/
 Lab3_RhythmGame/
